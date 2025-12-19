@@ -17,7 +17,7 @@ pip install pyrealsense2 opencv-python numpy
 ```
 for mediapipe version == 0.9.0.1:
 ```bash
-pip install mediapipe-0.9.0.1.whl
+pip install mediapipe-0.9.0.1-cp310-cp310-win_amd64.whl
 ```
 
 ## Start
